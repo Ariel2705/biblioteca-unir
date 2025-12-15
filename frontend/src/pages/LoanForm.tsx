@@ -58,12 +58,12 @@ export default function LoanForm(){
         <Typography variant="h5" gutterBottom>New Loan</Typography>
         {serverError && <Alert severity="error" sx={{ mb: 2 }}>{serverError}</Alert>}
         <form onSubmit={onSubmit}>
-          <TextField select fullWidth label="User" value={userId} onChange={e=>setUserId(Number(e.target.value))} sx={{ mb: 2 }} helperText={errors.userId} error={!!errors.userId}>
+          <TextField data-cy="user-select" select fullWidth label="User" value={userId} onChange={e=>setUserId(Number(e.target.value))} sx={{ mb: 2 }} helperText={errors.userId} error={!!errors.userId}>
             <MenuItem value="">Select</MenuItem>
             {users.map(u=> <MenuItem key={u.id} value={u.id}>{u.username}</MenuItem>)}
           </TextField>
 
-          <TextField select fullWidth label="Book" value={bookId} onChange={e=>setBookId(Number(e.target.value))} sx={{ mb: 2 }} helperText={errors.bookId} error={!!errors.bookId}>
+          <TextField data-cy="book-select" select fullWidth label="Book" value={bookId} onChange={e=>setBookId(Number(e.target.value))} sx={{ mb: 2 }} helperText={errors.bookId} error={!!errors.bookId}>
             <MenuItem value="">Select</MenuItem>
             {books.map(b=> <MenuItem key={b.id} value={b.id}>{b.title}</MenuItem>)}
           </TextField>

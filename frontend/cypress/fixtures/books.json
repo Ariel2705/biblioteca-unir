@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "availableCopies": 3
+  },
+  {
+    "id": 2,
+    "title": "The Pragmatic Programmer",
+    "author": "Andy Hunt",
+    "availableCopies": 1
+  }
+]
